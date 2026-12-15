@@ -1,0 +1,27 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets - never commit these
+.env
+*.env.local
+
+# Node / frontend
+node_modules/
+dist/
+build/
+
+# User uploads (keep the folder, ignore its contents)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Generated documents
+backend/generated/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
